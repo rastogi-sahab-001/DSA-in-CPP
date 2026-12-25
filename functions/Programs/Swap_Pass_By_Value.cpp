@@ -7,5 +7,5 @@ void swap(int a, int b){
     cout<<a<<endl<<b;
 }
 int main(){
-    swap(,10);
+    swap(20,10);
 }
